@@ -1,12 +1,338 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Shrusthi | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shrusthi HC | Supply Chain & Analytics</title>
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  color: #17243b;
+  line-height: 1.7;
+}
+nav {
+  background: #101e30;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 18px;
+  font-size: 14px;
+}
+.hero {
+  background: #101e30;
+  color: white;
+  padding: 75px 7%;
+}
+.hero h1 {
+  font-size: clamp(32px, 5vw, 58px);
+  line-height: 1.2;
+  max-width: 900px;
+  margin: 20px 0;
+}
+.hero h2 {
+  font-size: 25px;
+  font-weight: normal;
+  color: #a8bacd;
+}
+.hero p { max-width: 800px; }
+.eyebrow {
+  color: #5eead4;
+  letter-spacing: 2px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.button {
+  display: inline-block;
+  background: #0f766e;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 7px;
+  text-decoration: none;
+  margin: 12px 10px 12px 0;
+}
+.stats, .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 22px;
+}
+.stats { margin-top: 40px; }
+.stat {
+  background: #1c2d42;
+  padding: 24px;
+  border-radius: 10px;
+}
+.stat strong {
+  display: block;
+  font-size: 32px;
+  color: #5eead4;
+}
+section {
+  padding: 50px 7%;
+  max-width: 1500px;
+  margin: auto;
+}
+section h2 { font-size: 30px; }
+.card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+.card h3 { margin-top: 0; }
+.card a { color: #0f766e; }
+.tag {
+  display: inline-block;
+  background: #e7f3f1;
+  color: #115e59;
+  padding: 7px 14px;
+  border-radius: 6px;
+  margin: 5px;
+  font-size: 14px;
+}
+.status {
+  font-size: 12px;
+  font-weight: bold;
+  color: #526579;
+  letter-spacing: 1px;
+}
+footer {
+  background: #101e30;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+footer a { color: #5eead4; }
+</style>
 </head>
+
 <body>
-    <h1>Shrusthi Hakkrekoppa Chandrappa</h1>
-    <h2>Supply Chain Management | Statistics</h2>
-    <p>Welcome to my professional portfolio.</p>
+
+<nav>
+  <strong>SHRUSTHI HC.</strong>
+  <div>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow">
+    SUPPLY CHAIN & ANALYTICS PROFESSIONAL
+  </div>
+
+  <h1>Shrusthi Hakkrekoppa Chandrappa</h1>
+
+  <h2>Connecting supply chain strategy with statistical intelligence.</h2>
+
+  <p>
+    Supply chain and operations professional with six years
+    of experience, combining business expertise,
+    statistical modeling and analytical problem-solving
+    to support operational excellence.
+  </p>
+
+  <a class="button" href="#projects">Explore My Projects</a>
+
+  <a class="button" href="https://github.com/Shrusthi24">
+    GitHub Profile
+  </a>
+
+  <div class="stats">
+    <div class="stat">
+      <strong>6+</strong>
+      Years of Professional Experience
+    </div>
+    <div class="stat">
+      <strong>M.S.</strong>
+      Statistics Studies
+    </div>
+    <div class="stat">
+      <strong>2025</strong>
+      ASA DataFest Award
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a supply chain and operations professional with
+    experience in vendor management, supply chain analytics,
+    stakeholder coordination and business process improvement.
+    My graduate studies in Statistics complement my industry
+    experience with quantitative methods, predictive modeling
+    and data visualization.
+  </p>
+  <p>
+    My professional interests include supply planning,
+    inventory optimization, procurement, logistics,
+    manufacturing operations and supplier risk management.
+  </p>
+</section>
+
+<section id="experience">
+  <h2>Professional Experience</h2>
+
+  <div class="grid">
+    <article class="card">
+      <h3>Deloitte</h3>
+      <strong>Supply Chain Analytics</strong>
+      <p>
+        Supply chain analysis, vendor and client coordination,
+        inventory analytics, performance reporting and
+        data-driven business decision support.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>DXC Technology</h3>
+      <strong>Service Delivery Operations</strong>
+      <p>
+        Cross-functional coordination, incident management,
+        operational reporting, stakeholder communication
+        and continuous process improvement.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Featured Projects</h2>
+
+  <div class="grid">
+
+    <article class="card">
+      <p class="status">ACADEMIC PROJECT</p>
+      <h3>Global Earthquake Explorer</h3>
+      <p>
+        Interactive visualization of global earthquake
+        activity, spatial distribution, depth and
+        temporal patterns.
+      </p>
+      <span class="tag">R</span>
+      <span class="tag">Leaflet</span>
+      <span class="tag">Visualization</span>
+      <p>
+        <a href="https://github.com/Shrusthi24/GLOBAL-EARTHQUAKE-EXPLORER-SPATIAL-DEPTH-AND-TEMPORAL-PATTERNS">
+          View Project on GitHub
+        </a>
+      </p>
+    </article>
+
+    <article class="card">
+      <p class="status">PLANNED PROJECT</p>
+      <h3>Semiconductor Manufacturing & Supply Risk</h3>
+      <p>
+        Analyzing manufacturing yield, quality risk
+        and potential production capacity constraints
+        using statistical modeling.
+      </p>
+      <span class="tag">Statistics</span>
+      <span class="tag">Manufacturing</span>
+    </article>
+
+    <article class="card">
+      <p class="status">PLANNED PROJECT</p>
+      <h3>Demand Forecasting & Inventory Optimization</h3>
+      <p>
+        Forecasting demand and evaluating safety stock,
+        reorder points and inventory service levels.
+      </p>
+      <span class="tag">Forecasting</span>
+      <span class="tag">Inventory</span>
+    </article>
+
+    <article class="card">
+      <p class="status">PLANNED PROJECT</p>
+      <h3>Supplier Performance & Procurement Intelligence</h3>
+      <p>
+        Developing supplier scorecards and evaluating
+        delivery performance, procurement costs and
+        supply chain risks.
+      </p>
+      <span class="tag">Procurement</span>
+      <span class="tag">Supplier Risk</span>
+    </article>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Professional & Technical Skills</h2>
+
+  <div class="card">
+    <h3>Supply Chain & Operations</h3>
+    <span class="tag">Supply Planning</span>
+    <span class="tag">Inventory Management</span>
+    <span class="tag">Vendor Management</span>
+    <span class="tag">Procurement</span>
+    <span class="tag">Logistics</span>
+    <span class="tag">Demand Forecasting</span>
+    <span class="tag">KPI Reporting</span>
+
+    <h3>Enterprise Systems & Analytics</h3>
+    <span class="tag">Kinaxis</span>
+    <span class="tag">SAP</span>
+    <span class="tag">Microsoft Dynamics</span>
+    <span class="tag">SQL</span>
+    <span class="tag">Python</span>
+    <span class="tag">R</span>
+    <span class="tag">Power BI</span>
+    <span class="tag">Tableau</span>
+    <span class="tag">Advanced Excel</span>
+
+    <h3>Statistics & Modeling</h3>
+    <span class="tag">Regression</span>
+    <span class="tag">Time Series</span>
+    <span class="tag">ANOVA</span>
+    <span class="tag">Hypothesis Testing</span>
+    <span class="tag">Predictive Analytics</span>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education & Achievements</h2>
+
+  <div class="grid">
+    <article class="card">
+      <h3>Master of Science in Statistics</h3>
+      <p>California State University, East Bay</p>
+    </article>
+
+    <article class="card">
+      <h3>ASA DataFest 2025</h3>
+      <strong>Best Visualization Award</strong>
+      <p>
+        Recognition for data visualization and
+        communicating analytical insights.
+      </p>
+    </article>
+  </div>
+</section>
+
+<footer>
+  <p>Shrusthi Hakkrekoppa Chandrappa</p>
+  <p>Supply Chain Management | Statistics | Business Analytics</p>
+  <a href="https://github.com/Shrusthi24">GitHub Profile</a>
+  <p>© 2026 Shrusthi HC</p>
+</footer>
+
 </body>
 </html>

@@ -140,6 +140,54 @@ footer a { color: #5eead4; }
 .stats {
   clear: both;
 }
+  .hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1 1 600px;
+  min-width: 300px;
+}
+
+.hero-image {
+  flex: 0 0 280px;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-photo {
+  width: 280px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 3px solid #5eead4;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-image {
+    flex: none;
+  }
+
+  .profile-photo {
+    width: 220px;
+    height: 275px;
+  }
+
+  nav {
+    justify-content: center;
+  }
+}
 </style>
 </head>
 
